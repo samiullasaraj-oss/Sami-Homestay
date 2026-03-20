@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sami Homestay - Drass</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* HEADER */
+header {
+  background: url('1.jpg') center/cover no-repeat;
+  height: 70vh;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+header div {
+  background: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+section {
+  padding: 20px;
+}
+
+/* GALLERY */
+.gallery div {
+  margin-bottom: 25px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.gallery p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #222;
+}
+
+/* REVIEW BOX */
+.review-box {
+  background: white;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+/* BUTTON */
+button {
+  padding: 12px 20px;
+  margin: 10px 5px;
+  border: none;
+  background: green;
+  color: white;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* CONTACT */
+.contact {
+  background: #222;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <h1>🏔️ Sami Homestay</h1>
+    <h2>Mushkoo Valley, Drass</h2>
+    <p>The Second Coldest Inhabited Place ❄️</p>
+  </div>
+</header>
+
+<section>
+<h2>About Sami Homestay</h2>
+<p>
+Sami Homestay is located in the beautiful Mushkoo Valley of Drass, Ladakh. Surrounded by mountains, rivers, and peaceful nature, it offers a perfect stay for travelers.
+</p>
+<p>
+Drass is known as the second coldest inhabited place in the world, offering breathtaking landscapes and calm environment.
+</p>
+</section>
+
+<section>
+<h2>📍 Location</h2>
+<p>Sami Homestay, Mushkoo Valley, Drass, Ladakh, India</p>
+<p>Perfect place for trekking, wildlife exploration, and enjoying nature.</p>
+</section>
+
+<section class="gallery">
+<h2>Gallery</h2>
+
+<div>
+<img src="1.jpg">
+<p>Beautiful mountain views of Mushkoo Valley with fresh air and peaceful environment.</p>
+</div>
+
+<div>
+<img src="2.jpg">
+<p>Crystal clear river flowing through the valley creating a relaxing atmosphere.</p>
+</div>
+
+<div>
+<img src="3.jpg">
+<p>Natural landscapes perfect for trekking and photography.</p>
+</div>
+
+<div>
+<img src="4.jpg">
+<p>Peaceful surroundings near Sami Homestay.</p>
+</div>
+
+<div>
+<img src="5.jpg">
+<p>Comfortable and clean rooms for guests.</p>
+</div>
+
+<div>
+<img src="6.jpg">
+<p>Cozy beds ensuring a relaxing stay.</p>
+</div>
+
+<div>
+<img src="7.jpg">
+<p>Wildlife areas where brown bears can be spotted.</p>
+</div>
+
+<div>
+<img src="8.jpg">
+<p>Local culture and village life of Drass.</p>
+</div>
+
+</section>
+
+<section>
+<h2>⭐ Guest Reviews</h2>
+
+<form onsubmit="addReview(event)">
+<input type="text" id="name" placeholder="Your Name" required>
+<textarea id="review" placeholder="Write your experience..." required></textarea>
+<button type="submit">Submit Review</button>
+</form>
+
+<div id="reviews"></div>
+
+</section>
+
+<section class="contact">
+<h2>Contact Us</h2>
+<p>📞 9103503869 / 990744743</p>
+<p>📍 Sami Homestay, Mushkoo Valley, Drass</p>
+
+<a href="https://chat.whatsapp.com/CyNeOo6wZZCGZRai8MsTay" target="_blank">
+<button>Join WhatsApp Group</button>
+</a>
+
+<br><br>
+
+<a href="https://wa.me/919103503869" target="_blank">
+<button>📲 Book on WhatsApp</button>
+</a>
+
+</section>
+
+<script>
+function addReview(event) {
+  event.preventDefault();
+
+  let name = document.getElementById("name").value;
+  let review = document.getElementById("review").value;
+
+  let reviewBox = document.createElement("div");
+  reviewBox.className = "review-box";
+  reviewBox.innerHTML = "<b>" + name + "</b><p>" + review + "</p>";
+
+  document.getElementById("reviews").appendChild(reviewBox);
+
+  document.getElementById("name").value = "";
+  document.getElementById("review").value = "";
+}
+</script>
+
+</body>
+</html>
